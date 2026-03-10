@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+
+# Audio files
+*.mp3
+*.wav
+
+# Exports and Saves
+saves/
+exports/
+*.json
+*.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+Thumbs.db
+.DS_Store
